@@ -613,7 +613,7 @@ h2.section-title {
 
 .product-card:hover {
     transform: translateY(-6px);
-    box-shadow: 
+    box-shadow:
         0 15px 30px rgba(0, 0, 0, 0.4),
         0 0 20px rgba(197, 155, 59, 0.4);
 }
@@ -708,13 +708,13 @@ h2.section-title {
     display: flex;
     flex-direction: row;
     align-items: stretch;
-    background: linear-gradient(135deg, 
-        rgba(26, 26, 26, 0.95) 0%, 
-        rgba(15, 15, 15, 0.98) 100%);
+    background: linear-gradient(135deg,
+            rgba(26, 26, 26, 0.95) 0%,
+            rgba(15, 15, 15, 0.98) 100%);
     border-radius: 20px;
     overflow: hidden;
     border: 1px solid rgba(197, 155, 59, 0.3);
-    box-shadow: 
+    box-shadow:
         0 15px 35px rgba(0, 0, 0, 0.4),
         0 5px 15px rgba(0, 0, 0, 0.3);
     transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
@@ -745,12 +745,13 @@ h2.section-title {
 .col-12.mb-4 .product-card .col-lg-5 {
     flex: 0 0 41.666667%;
     max-width: 41.666667%;
-    background: linear-gradient(45deg, 
-        rgba(10, 10, 10, 0.9) 0%, 
-        rgba(20, 20, 20, 0.95) 100%);
+    background: linear-gradient(45deg,
+            rgba(10, 10, 10, 0.9) 0%,
+            rgba(20, 20, 20, 0.95) 100%);
     padding: 25px;
     position: relative;
-    overflow: hidden; /* ✅ FIXED: Prevents image overflow */
+    overflow: hidden;
+    /* ✅ FIXED: Prevents image overflow */
 }
 
 /* Image styling - Full height */
@@ -760,11 +761,13 @@ h2.section-title {
     min-height: 300px;
     max-height: 100%;
     object-fit: cover;
-    border-radius: 8px; /* ✅ Border radius reduced from 15px to 8px */
+    border-radius: 8px;
+    /* ✅ Border radius reduced from 15px to 8px */
     transition: all 0.6s ease;
     filter: brightness(0.9) saturate(1.1) contrast(1.05);
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-    transform-origin: center center; /* ✅ Center zoom origin */
+    transform-origin: center center;
+    /* ✅ Center zoom origin */
 }
 
 /* Right Text Column - Flexible width */
@@ -772,9 +775,9 @@ h2.section-title {
     flex: 0 0 58.333333%;
     max-width: 58.333333%;
     padding: 40px;
-    background: linear-gradient(135deg, 
-        rgba(255, 255, 255, 0.03) 0%, 
-        rgba(0, 0, 0, 0.4) 100%);
+    background: linear-gradient(135deg,
+            rgba(255, 255, 255, 0.03) 0%,
+            rgba(0, 0, 0, 0.4) 100%);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -802,7 +805,7 @@ h2.section-title {
     text-align: left;
     display: inline-block;
     border: none;
-    box-shadow: 
+    box-shadow:
         0 6px 20px rgba(197, 155, 59, 0.3),
         inset 0 1px 0 rgba(255, 255, 255, 0.2);
     max-width: fit-content;
@@ -842,10 +845,10 @@ h2.section-title {
     transform: translateY(-50%);
     width: 4px;
     height: 60%;
-    background: linear-gradient(to bottom, 
-        transparent, 
-        var(--gold), 
-        transparent);
+    background: linear-gradient(to bottom,
+            transparent,
+            var(--gold),
+            transparent);
     border-radius: 2px;
     opacity: 0.5;
 }
@@ -853,14 +856,15 @@ h2.section-title {
 /* Hover effects for cake section with golden shadow only */
 .col-12.mb-4 .product-card:hover {
     transform: translateY(-8px);
-    box-shadow: 
+    box-shadow:
         0 25px 50px rgba(0, 0, 0, 0.5),
         0 10px 25px rgba(0, 0, 0, 0.4),
         0 0 25px rgba(197, 155, 59, 0.4);
 }
 
 .col-12.mb-4 .product-card:hover .col-lg-5 img {
-    transform: scale(1.05); /* ✅ FIXED: Reduced zoom to prevent overflow */
+    transform: scale(1.05);
+    /* ✅ FIXED: Reduced zoom to prevent overflow */
 }
 
 /* ---------- DARK SECTION ---------- */
@@ -1791,44 +1795,45 @@ h2.section-title {
 
 /* Tablet and Desktop Responsive */
 @media (max-width: 1200px) {
+
     /* Product cards for 4 in a row */
     .col-lg-3 .product-card {
         min-height: 400px;
     }
-    
+
     .col-lg-3 .product-card .card-media {
         height: 180px;
     }
-    
+
     /* For 3 cards */
     .col-lg-4 .product-card {
         min-height: 420px;
     }
-    
+
     .col-lg-4 .product-card .card-media {
         height: 200px;
     }
-    
+
     /* For 2 cards */
     .col-lg-6 .product-card {
         min-height: 440px;
     }
-    
+
     .col-lg-6 .product-card .card-media {
         height: 220px;
     }
-    
+
     /* Cake section */
     .col-12.mb-4 .product-card .col-lg-5,
     .col-12.mb-4 .product-card .col-lg-7 {
         min-height: 320px;
     }
-    
+
     /* Hero section */
     .hero .display-4 {
         font-size: 2.5rem;
     }
-    
+
     /* Product banner */
     .product-banner {
         height: 280px;
@@ -1837,64 +1842,68 @@ h2.section-title {
 
 /* Tablet - 992px */
 @media (max-width: 992px) {
+
     /* Tablet - 2 cards per row */
-    .col-lg-3, .col-lg-4 {
+    .col-lg-3,
+    .col-lg-4 {
         flex: 0 0 50%;
         max-width: 50%;
     }
-    
+
     /* For 2 cards */
     .col-lg-3 .product-card,
     .col-lg-4 .product-card {
         min-height: 420px;
     }
-    
+
     .col-lg-3 .product-card .card-media,
     .col-lg-4 .product-card .card-media {
         height: 200px;
     }
-    
+
     /* For 1 card */
     .col-lg-6 .product-card {
         min-height: 400px;
     }
-    
+
     .col-lg-6 .product-card .card-media {
         height: 220px;
     }
-    
+
     /* Cake section - mobile view */
     .col-12.mb-4 .product-card {
         flex-direction: column;
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5,
     .col-12.mb-4 .product-card .col-lg-7 {
         flex: 0 0 100%;
         max-width: 100%;
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5 {
         padding: 20px;
         min-height: 250px;
-        overflow: hidden; /* ✅ Ensure mobile view also has overflow hidden */
+        overflow: hidden;
+        /* ✅ Ensure mobile view also has overflow hidden */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5 img {
         min-height: 250px;
         max-height: 250px;
-        border-radius: 8px; /* ✅ Mobile view में भी same border radius */
+        border-radius: 8px;
+        /* ✅ Mobile view में भी same border radius */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-7 {
         padding: 30px;
         min-height: auto;
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-7::before {
         display: none;
     }
-    
+
     /* Add separator for mobile */
     .col-12.mb-4 .product-card .col-lg-5::after {
         content: '';
@@ -1903,41 +1912,41 @@ h2.section-title {
         left: 25%;
         width: 50%;
         height: 2px;
-        background: linear-gradient(to right, 
-            transparent, 
-            var(--gold), 
-            transparent);
+        background: linear-gradient(to right,
+                transparent,
+                var(--gold),
+                transparent);
         opacity: 0.3;
     }
-    
+
     /* Hero section */
     .hero {
         padding: 80px 0;
     }
-    
+
     .hero .display-4 {
         font-size: 2.2rem;
     }
-    
+
     /* Contact page */
     .contact-hero h1 {
         font-size: 3rem;
     }
-    
+
     .contact-card {
         padding: 25px;
     }
-    
+
     .contact-card h3 {
         font-size: 1.6rem;
     }
-    
+
     /* Product banner */
     .product-banner {
         height: 250px;
         margin: 30px 0;
     }
-    
+
     .banner-caption {
         font-size: 24px;
         left: 20px;
@@ -1947,79 +1956,84 @@ h2.section-title {
 
 /* Mobile - 768px */
 @media (max-width: 768px) {
+
     /* Mobile - 1 card per row */
-    .col-lg-3, .col-lg-4, .col-lg-6 {
+    .col-lg-3,
+    .col-lg-4,
+    .col-lg-6 {
         flex: 0 0 100%;
         max-width: 100%;
     }
-    
+
     /* All cards same size on mobile */
     .product-card {
         min-height: 380px;
         margin-bottom: 20px;
     }
-    
+
     .product-card .card-media {
         height: 200px;
     }
-    
+
     .product-title {
         font-size: 1rem;
         padding: 6px 12px;
     }
-    
+
     .product-desc {
         font-size: 0.9rem;
     }
-    
+
     /* Cake section mobile */
     .col-12.mb-4 .product-card {
         border-radius: 15px;
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5 {
         padding: 15px;
         min-height: 220px;
-        overflow: hidden; /* ✅ Mobile में भी overflow hidden */
+        overflow: hidden;
+        /* ✅ Mobile में भी overflow hidden */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5 img {
         min-height: 220px;
         max-height: 220px;
-        border-radius: 8px; /* ✅ Mobile view में भी same border radius */
+        border-radius: 8px;
+        /* ✅ Mobile view में भी same border radius */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-7 {
         padding: 25px;
     }
-    
+
     .col-12.mb-4 .product-card .product-title {
         font-size: 1.5rem;
         padding: 10px 25px;
         margin-bottom: 20px;
     }
-    
+
     .col-12.mb-4 .product-card .product-desc {
         font-size: 1rem;
         line-height: 1.6;
         padding-left: 15px;
     }
-    
+
     .col-12.mb-4 .product-card .product-desc::before {
         font-size: 2.5rem;
         top: -5px;
     }
-    
+
     /* Hero section */
     .hero {
         padding: 60px 20px;
         text-align: center;
     }
-    
+
     .hero .display-4 {
         font-size: 2rem;
     }
-    
+
     /* Footer - Fixed: Single line layout for desktop with adjusted font sizes */
     .footer-container {
         flex-direction: row;
@@ -2028,37 +2042,37 @@ h2.section-title {
         flex-wrap: nowrap;
         overflow-x: auto;
     }
-    
+
     .footer-section {
         flex: 0 0 auto;
         margin: 10px 20px;
         min-width: 180px;
     }
-    
+
     /* Contact page */
     .contact-hero h1 {
         font-size: 2.5rem;
     }
-    
+
     .contact-hero p {
         font-size: 1.1rem;
     }
-    
+
     .dark-section {
         padding: 25px;
     }
-    
+
     /* Product banner */
     .product-banner {
         height: 200px;
     }
-    
+
     .banner-caption {
         font-size: 20px;
         left: 15px;
         bottom: 10px;
     }
-    
+
     .banner-subtitle {
         left: 15px;
         bottom: 5px;
@@ -2068,175 +2082,181 @@ h2.section-title {
 
 /* Small Mobile - 576px */
 @media (max-width: 576px) {
+
     /* Small mobile */
     .product-card {
         min-height: 350px;
     }
-    
+
     .product-card .card-media {
         height: 180px;
     }
-    
+
     .product-title {
         font-size: 0.9rem;
         padding: 5px 10px;
     }
-    
+
     .product-desc {
         font-size: 0.85rem;
     }
-    
+
     /* Cake section small mobile */
     .col-12.mb-4 .product-card .col-lg-5 {
         min-height: 200px;
         padding: 12px;
-        overflow: hidden; /* ✅ Small mobile में भी overflow hidden */
+        overflow: hidden;
+        /* ✅ Small mobile में भी overflow hidden */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-5 img {
         min-height: 200px;
         max-height: 200px;
-        border-radius: 8px; /* ✅ Small mobile में भी same border radius */
+        border-radius: 8px;
+        /* ✅ Small mobile में भी same border radius */
     }
-    
+
     .col-12.mb-4 .product-card .col-lg-7 {
         padding: 20px;
     }
-    
+
     .col-12.mb-4 .product-card .product-title {
         font-size: 1.3rem;
         padding: 8px 20px;
         margin-bottom: 15px;
     }
-    
+
     .col-12.mb-4 .product-card .product-desc {
         font-size: 0.95rem;
         line-height: 1.5;
         padding-left: 10px;
     }
-    
+
     .col-12.mb-4 .product-card .product-desc::before {
         font-size: 2rem;
         top: 0;
     }
-    
+
     /* Navbar responsive */
     .navbar .container {
         padding-left: 10px;
         padding-right: 10px;
     }
-    
+
     .navbar .brand-text {
         font-size: 14px;
     }
-    
+
     .navbar-nav .nav-item .nav-link {
         padding: 6px 8px;
         font-size: 14px;
     }
-    
+
     .dropdown-menu a.dropdown-item {
         font-size: 14px;
         padding: 6px 12px;
     }
-    
+
     /* Register form compact */
     .register-card-compact {
         max-width: 320px;
     }
-    
+
     .card-header-compact {
         padding: 0.6rem;
     }
-    
+
     .card-body-compact {
         padding: 0.6rem;
     }
-    
+
     .lock-container-compact {
         width: 35px;
         height: 35px;
         font-size: 14px;
     }
-    
+
     .card-header-compact h3 {
         font-size: 1rem;
     }
-    
+
     .form-control-compact {
         height: 32px;
         font-size: 0.8rem;
     }
-    
+
     .btn-gold-compact {
         padding: 7px;
         font-size: 0.85rem;
     }
-    
+
     /* Contact page */
     .contact-card {
         padding: 20px;
     }
-    
+
     .contact-card h3 {
         font-size: 1.4rem;
     }
-    
+
     .contact-hero h1 {
         font-size: 2rem;
     }
-    
+
     .contact-hero p {
         font-size: 1rem;
     }
-    
+
     /* Footer - Fixed: Stack vertically on mobile */
     .footer-container {
         flex-direction: column;
         text-align: center;
         flex-wrap: wrap;
     }
-    
+
     .footer-section {
         flex: 0 0 100%;
         margin: 15px 0;
         min-width: 100%;
     }
-    
-    .footer-section h3, .footer-section h4 {
+
+    .footer-section h3,
+    .footer-section h4 {
         font-size: 16px;
         margin-bottom: 10px;
     }
-    
-    .footer-section p, .footer-section li, .footer-section a {
+
+    .footer-section p,
+    .footer-section li,
+    .footer-section a {
         font-size: 13px;
     }
-    
+
     /* Product banner */
     .product-banner {
         height: 170px;
         margin: 20px 0;
     }
-    
+
     .banner-caption {
         font-size: 18px;
         left: 10px;
         bottom: 8px;
     }
-    
+
     .banner-subtitle {
         left: 10px;
         bottom: 2px;
         font-size: 11px;
     }
-    
+
     /* Reduce shadow intensity on mobile */
     .product-card:hover {
-        box-shadow: 
+        box-shadow:
             0 10px 25px rgba(0, 0, 0, 0.4),
             0 0 15px rgba(197, 155, 59, 0.3);
     }
-    
+
     .product-banner:hover {
         box-shadow:
             0 12px 35px rgba(0, 0, 0, 0.4),
@@ -2250,32 +2270,32 @@ h2.section-title {
     .product-card {
         min-height: 320px;
     }
-    
+
     .product-card .card-media {
         height: 160px;
     }
-    
+
     .product-title {
         font-size: 0.85rem;
         padding: 4px 8px;
     }
-    
+
     .product-desc {
         font-size: 0.8rem;
     }
-    
+
     .price-badge {
         top: 8px;
         right: 8px;
         padding: 6px 10px;
         font-size: 0.8rem;
     }
-    
+
     /* Product banner */
     .product-banner {
         height: 150px;
     }
-    
+
     .banner-caption {
         font-size: 16px;
     }
@@ -2287,6 +2307,7 @@ h2.section-title {
         opacity: 0;
         transform: translateX(-20px);
     }
+
     to {
         opacity: 1;
         transform: translateX(0);
@@ -2335,9 +2356,12 @@ h2.section-title {
 
 /* Animation for loading */
 @keyframes golden-pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 0.7;
     }
+
     50% {
         opacity: 1;
     }
@@ -2358,7 +2382,7 @@ h2.section-title {
     .product-banner:hover {
         transform: translateY(-3px);
     }
-    
+
     .product-banner:hover img {
         animation-duration: 25s;
     }
@@ -2370,7 +2394,7 @@ h2.section-title {
     .site-footer {
         padding: 40px 20px 15px;
     }
-    
+
     .footer-container {
         display: flex;
         flex-direction: row;
@@ -2382,7 +2406,7 @@ h2.section-title {
         overflow-x: visible;
         gap: 20px;
     }
-    
+
     .footer-section {
         flex: 1;
         margin: 0 10px;
@@ -2390,40 +2414,40 @@ h2.section-title {
         max-width: 250px;
         padding: 0 10px;
     }
-    
+
     .footer-section h3,
     .footer-section h4 {
         font-size: 18px;
         margin-bottom: 12px;
         white-space: nowrap;
     }
-    
+
     .footer-section p,
     .footer-section li,
     .footer-section a {
         font-size: 14px;
         line-height: 1.5;
     }
-    
+
     .footer-section ul li {
         margin-bottom: 8px;
         white-space: nowrap;
     }
-    
+
     .social-icons {
         display: flex;
         justify-content: flex-start;
         gap: 12px;
         margin-top: 10px;
-        
-        
+
+
     }
-    
+
     .social-icons a {
         margin-right: 0;
         font-size: 18px;
     }
-    
+
     .footer-bottom {
         margin-top: 25px;
         font-size: 13px;
@@ -2437,17 +2461,17 @@ h2.section-title {
         gap: 40px;
         padding: 0 40px;
     }
-    
+
     .footer-section {
         margin: 0 15px;
         max-width: 280px;
     }
-    
+
     .footer-section h3,
     .footer-section h4 {
         font-size: 20px;
     }
-    
+
     .footer-section p,
     .footer-section li,
     .footer-section a {
@@ -2460,41 +2484,41 @@ h2.section-title {
     .site-footer {
         padding: 30px 15px 15px;
     }
-    
+
     .footer-container {
         flex-direction: column;
         text-align: center;
     }
-    
+
     .footer-section {
         flex: 0 0 100%;
         margin: 15px 0;
         max-width: 100%;
         padding: 0;
     }
-    
+
     .footer-section h3,
     .footer-section h4 {
         font-size: 18px;
         margin-bottom: 10px;
     }
-    
+
     .footer-section p,
     .footer-section li,
     .footer-section a {
         font-size: 14px;
     }
-    
+
     .social-icons {
         justify-content: center;
         gap: 15px;
         margin-top: 15px;
     }
-    
+
     .social-icons a {
         font-size: 20px;
     }
-    
+
     .footer-bottom {
         margin-top: 20px;
         font-size: 12px;
