@@ -160,7 +160,7 @@
 
     try {
       users = JSON.parse(localStorage.getItem(USERS_KEY)) || [];
-    } catch {}
+    } catch { }
 
     if (users.find(u => u.email === email)) {
       return { success: false, message: "Email already exists!" };
@@ -190,7 +190,7 @@
 
     try {
       users = JSON.parse(localStorage.getItem(USERS_KEY)) || [];
-    } catch {}
+    } catch { }
 
     const user = users.find(u => u.email === email && u.password === password);
 
@@ -271,10 +271,13 @@
       valid = false;
     }
 
-    if (!email.includes('@')) {
+    const emailPattern = /^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z0-9]+)*@[A-Za-z0-9]+(\.[A-Za-z0-9]+)+$/;
+
+    if (!emailPattern.test(email)) {
       showError('#user-email', "Invalid email");
       valid = false;
     }
+
 
     if (!/^\d{11,}$/.test(phone)) {
       showError('#user-phone', "Phone must be 11 digits");
@@ -551,14 +554,14 @@ document.querySelectorAll('.navbar .nav-link').forEach(link => {
 // product bar scroll 
 
 // Sticky Chocolates Click-and-Drag Scroll Functionality
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', function () {
   const stickyChocolates = document.getElementById('stickyChocolates');
   if (!stickyChocolates) return;
-  
+
   let isDragging = false;
   let startX;
   let scrollLeft;
-  
+
   // Only enable on mobile/small screens
   function enableDragScrolling() {
     if (window.innerWidth < 768) {
@@ -566,21 +569,21 @@ document.addEventListener('DOMContentLoaded', function() {
       stickyChocolates.style.cursor = 'grab';
       stickyChocolates.style.overflowX = 'auto';
       stickyChocolates.style.whiteSpace = 'nowrap';
-      
+
       const links = stickyChocolates.querySelectorAll('a');
       const row = document.getElementById('chocolatesRow');
-      
+
       if (row) {
         row.style.display = 'inline-flex';
         row.style.flexWrap = 'nowrap';
         row.style.width = 'max-content';
       }
-      
+
       links.forEach(link => {
         link.style.display = 'inline-block';
         link.style.float = 'none';
       });
-      
+
       // Hide scrollbar
       stickyChocolates.style.scrollbarWidth = 'none';
       stickyChocolates.style.msOverflowStyle = 'none';
@@ -591,101 +594,101 @@ document.addEventListener('DOMContentLoaded', function() {
       stickyChocolates.style.whiteSpace = '';
       stickyChocolates.style.scrollbarWidth = '';
       stickyChocolates.style.msOverflowStyle = '';
-      
+
       const links = stickyChocolates.querySelectorAll('a');
       const row = document.getElementById('chocolatesRow');
-      
+
       if (row) {
         row.style.display = '';
         row.style.flexWrap = '';
         row.style.width = '';
       }
-      
+
       links.forEach(link => {
         link.style.display = '';
         link.style.float = '';
       });
     }
   }
-  
+
   // Mouse down - start dragging
-  stickyChocolates.addEventListener('mousedown', function(e) {
+  stickyChocolates.addEventListener('mousedown', function (e) {
     if (window.innerWidth >= 768) return;
-    
+
     isDragging = true;
     this.style.cursor = 'grabbing';
     startX = e.pageX - this.offsetLeft;
     scrollLeft = this.scrollLeft;
-    
+
     // Prevent text selection
     this.style.userSelect = 'none';
     this.style.webkitUserSelect = 'none';
-    
+
     e.preventDefault();
   });
-  
+
   // Mouse leave - stop dragging
-  stickyChocolates.addEventListener('mouseleave', function() {
+  stickyChocolates.addEventListener('mouseleave', function () {
     if (window.innerWidth >= 768) return;
-    
+
     isDragging = false;
     this.style.cursor = 'grab';
     this.style.userSelect = '';
     this.style.webkitUserSelect = '';
   });
-  
+
   // Mouse up - stop dragging
-  stickyChocolates.addEventListener('mouseup', function() {
+  stickyChocolates.addEventListener('mouseup', function () {
     if (window.innerWidth >= 768) return;
-    
+
     isDragging = false;
     this.style.cursor = 'grab';
     this.style.userSelect = '';
     this.style.webkitUserSelect = '';
   });
-  
+
   // Mouse move - handle dragging
-  stickyChocolates.addEventListener('mousemove', function(e) {
+  stickyChocolates.addEventListener('mousemove', function (e) {
     if (window.innerWidth >= 768 || !isDragging) return;
-    
+
     e.preventDefault();
     const x = e.pageX - this.offsetLeft;
     const walk = (x - startX) * 2;
     this.scrollLeft = scrollLeft - walk;
   });
-  
+
   // Touch events for mobile
-  stickyChocolates.addEventListener('touchstart', function(e) {
+  stickyChocolates.addEventListener('touchstart', function (e) {
     if (window.innerWidth >= 768) return;
-    
+
     isDragging = true;
     startX = e.touches[0].pageX - this.offsetLeft;
     scrollLeft = this.scrollLeft;
   });
-  
-  stickyChocolates.addEventListener('touchend', function() {
+
+  stickyChocolates.addEventListener('touchend', function () {
     if (window.innerWidth >= 768) return;
-    
+
     isDragging = false;
   });
-  
-  stickyChocolates.addEventListener('touchmove', function(e) {
+
+  stickyChocolates.addEventListener('touchmove', function (e) {
     if (window.innerWidth >= 768 || !isDragging) return;
-    
+
     e.preventDefault();
     const x = e.touches[0].pageX - this.offsetLeft;
     const walk = (x - startX) * 2;
     this.scrollLeft = scrollLeft - walk;
   });
-  
+
   // Prevent text selection while dragging
-  stickyChocolates.addEventListener('selectstart', function(e) {
+  stickyChocolates.addEventListener('selectstart', function (e) {
     if (isDragging) {
       e.preventDefault();
       return false;
     }
   });
-  
+
   // Initialize
   enableDragScrolling();
   window.addEventListener('resize', enableDragScrolling);

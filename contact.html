@@ -62,6 +62,7 @@ freshness and quality right to your doorstep across London.">
       </div>
     </div>
   </nav>
+
   <!-- ================= CONTACT HERO ================= -->
   <section class="contact-hero">
     <div class="overlay"></div>
@@ -90,12 +91,11 @@ freshness and quality right to your doorstep across London.">
               </form>
             </div>
 
-            <!-- Google Map (English, Geo Coordinates pin) -->
+            <!-- Google Map -->
             <div class="col-md-6">
               <iframe src="https://www.google.com/maps/embed?center=24.8607349,67.0707812&zoom=14&language=en"
                 width="100%" height="100%" style="border:0; min-height: 350px;" allowfullscreen="" loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade">
-              </iframe>
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
             </div>
           </div>
         </div>
@@ -103,7 +103,7 @@ freshness and quality right to your doorstep across London.">
     </div>
   </section>
 
-  <!-- ====== Contact Form JS (single, fixed) ====== -->
+  <!-- ====== Contact Form JS (Strict Validation) ====== -->
   <script>
     document.getElementById('contactForm').addEventListener('submit', function (e) {
       e.preventDefault();
@@ -113,18 +113,20 @@ freshness and quality right to your doorstep across London.">
       const message = document.getElementById('message').value.trim();
 
       // Name validation: letters & spaces only, minimum 3 characters
-      const nameRegex = /^[a-zA-Z\s]{3,}$/;
+      const nameRegex = /^[A-Za-z\s]{3,}$/;
       if (!nameRegex.test(name)) {
         alert('Please enter a valid name (letters and spaces only, at least 3 characters).');
         return;
       }
 
-      // Email validation
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      // Email validation — strict: only letters/numbers, dot allowed in username, single @
+      const emailRegex = /^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z0-9]+)*@[A-Za-z0-9]+(\.[A-Za-z0-9]+)+$/;
+
       if (!emailRegex.test(email)) {
-        alert('Please enter a valid email address.');
+        alert("Please enter a valid email address (letters/numbers only, single @, dot allowed in username).");
         return;
       }
+
 
       // Message validation
       if (message === "") {
@@ -132,15 +134,11 @@ freshness and quality right to your doorstep across London.">
         return;
       }
 
-      // Success popup (simple)
+      // Success message
       alert('✅ Your message has been successfully sent!');
-
-      // Clear form
       document.getElementById('contactForm').reset();
     });
   </script>
-
-
 
   <!-- Footer -->
   <footer class="site-footer">
@@ -181,57 +179,10 @@ freshness and quality right to your doorstep across London.">
     </div>
   </footer>
 
-
-
-
-  <!-- scripts -->
+  <!-- Scripts -->
   <script src="jquery-3.7.1.js"></script>
   <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
   <script src="script.js"></script>
-
-
-  <!-- Validation & Popup Script -->
-  <script>
-    const form = document.querySelector('.contact-form form');
-    const popup = document.createElement('div');
-    popup.className = 'popup-success';
-    popup.innerText = 'Message sent successfully!';
-    document.body.appendChild(popup);
-
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-
-      const name = form.querySelector('input[type="text"]').value.trim();
-      const email = form.querySelector('input[type="email"]').value.trim();
-      const subject = form.querySelector('input[placeholder="Subject"]').value.trim();
-      const message = form.querySelector('textarea').value.trim();
-
-      const nameRegex = /^[A-Za-z\s]+$/;
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-      if (!nameRegex.test(name)) {
-        alert("Please enter a valid name (letters only).");
-        return;
-      }
-      if (!emailRegex.test(email)) {
-        alert("Please enter a valid email address.");
-        return;
-      }
-      if (subject === "" || message === "") {
-        alert("Subject and message cannot be empty.");
-        return;
-      }
-
-      // Show popup
-      popup.style.display = 'block';
-      setTimeout(() => {
-        popup.style.display = 'none';
-        form.reset();
-      }, 3000);
-    });
-  </script>
-
-
 </body>
 
 </html>

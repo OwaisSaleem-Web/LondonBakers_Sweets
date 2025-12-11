@@ -229,14 +229,18 @@
           valid = false;
         }
 
-        // Email validation
-        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        const emailPattern = /^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z0-9]+)*@[A-Za-z0-9]+(\.[A-Za-z0-9]+)+$/;
+
+        if (!emailPattern.test(email)) {
           showError("#emailError", "Please enter a valid email address.");
           if (valid) {
             $("#email").focus();
             valid = false;
           }
         }
+
+
+
 
         // Password validation
         if (password.length < 6) {

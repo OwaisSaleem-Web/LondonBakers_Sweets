@@ -253,10 +253,11 @@
           let valid = true;
 
           // Email validation
-          if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+          if (!/^[A-Za-z][A-Za-z0-9]*(\.[A-Za-z0-9]+)*@[A-Za-z0-9]+(\.[A-Za-z0-9]+)+$/.test(email)) {
             showError("#loginEmailError", "Invalid email format.");
             valid = false;
           }
+
 
           // Password validation (min 4 characters)
           if (password.length < 4) {
